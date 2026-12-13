@@ -1,0 +1,1 @@
+{"name":"together-album","private":true,"version":"1.0.0","type":"module","scripts":{"dev":"vite","build":"vite build","preview":"vite preview"},"dependencies":{"@supabase/supabase-js":"^2.78.0","react":"^19.0.0","react-day-picker":"^10.0.2","react-dom":"^19.0.0"},"devDependencies":{"vite":"^6.0.0"}}
